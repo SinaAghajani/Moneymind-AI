@@ -1,0 +1,12 @@
+
+customtkinter
+SQLAlchemy
+matplotlib
+pandas
+openpyxl
+reportlab
+Pillow
+pyinstaller
+jdatetime
+arabic-reshaper
+python-bidi
